@@ -198,3 +198,4 @@ The app includes dummy authentication with the following test accounts:
 © 2024 tentwenty. All rights reserved.
 
 # ticktock-app
+# tentwenty
